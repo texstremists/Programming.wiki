@@ -15,4 +15,11 @@ The ECCM conference had a session on OpenSource software development for Computa
 * Giraffe -  [giraffe](http://sites.poli.usp.br/p/alfredo.gay/giraffe.html) // A Generic Interface Readily Accessible for Finite Elements platform coded using C++ language, with the objective of generating a base-interface to be used by researchers, to implement their own finite element formulations. Former “FemCable”, which had the objective of simulating offshore structures. 
 * Oofelie -  [OOFELIE](http://open-engineering.com/index.php/rus/Products/The-OOFELIE-Multiphysics-Suite) // A Multiphysics Suite that provides unique capabilities to analyze industrial applications such as: Sensors and actuators, including MEMS (Micro-Electro-Mechanical Systems), Optomechanical systems including MOEMS (Micro-Opto-Electro-Mechanical Systems and FSI (Fluid Structure Interaction). 
 * FEAP -  [projects.ce.berkeley.edu/feap](http://projects.ce.berkeley.edu/feap) // A general purpose finite element analysis program which is designed for research and educational use.
+* preCICE - [precice.org](https://www.precice.org) // (Precise Code Interaction Coupling Environment) is a coupling library for partitioned multi-physics simulations. Partitioned means that preCICE couples existing programs (solvers) capable of simulating a subpart of the complete physics involved in a simulation.
 
+For creating and developing software, the experts suggested to use: 
+- github (or something similar), 
+- github wiki (for user documentation), 
+- gitter (for live discussion), 
+- trello (project organisation) and 
+- doxygen (for developer documentation). 
