@@ -161,7 +161,7 @@ function jobhelper(paramFile, outputDir, jobIdx, jobName)
 %       OUTPUTDIR: main output directory where the results are written. 
 %                  JOBHELPER creates a subdirectory in it based on the job index
 %       JOBIDX:    current job index, typically an environment variable gives it
-%       JOBNAME:   name of the job, JOBHELPER calls a function of the name name
+%       JOBNAME:   name of the job, JOBHELPER calls a function of this name
 %   
 %   Example:
 %       jobhelper('paramValues.txt', pwd, 2, 'testSim');
@@ -169,7 +169,7 @@ function jobhelper(paramFile, outputDir, jobIdx, jobName)
 %   See also  TESTSIM
 %   
 %   Zoltan Csati
-%   02/08/2018
+%   03/08/2018
 
 
 if exist(outputDir, 'file') == 0
@@ -177,6 +177,9 @@ if exist(outputDir, 'file') == 0
 end
 
 % Create a subdirectory for the current job
+if isnumeric(jobIdx)
+    jobIdx = num2str(jobIdx);
+end
 subDirName = [jobName, '-', jobIdx];
 fullPath = fullfile(outputDir, subDirName);
 mkdir(fullPath);
